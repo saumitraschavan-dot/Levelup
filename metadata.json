@@ -1,0 +1,6 @@
+{
+  "name": "The System",
+  "description": "Real-Life System self-improvement app transforming daily habits, deep work, learning, and fitness into an RPG progression system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
